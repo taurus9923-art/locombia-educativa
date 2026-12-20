@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Probabilidades | CHANCE LOCOMBIA 24/7</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <script src="js/app.js" defer></script>
+
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div class="top-content">
+
+            <div>
+                🇨🇴 Colombia |
+                <span id="fecha"></span>
+            </div>
+
+            <div>
+                🕒 Hora de Colombia:
+                <span id="hora"></span>
+            </div>
+
+        </div>
+    </div>
+
+    <header>
+
+        <div class="logo">
+            CHANCE LOCOMBIA <span>24/7</span>
+        </div>
+
+        <p>Portal informativo y educativo de Colombia</p>
+
+    </header>
+
+    <nav>
+
+        <a href="index.html">Inicio</a>
+        <a href="loterias.html">Loterías</a>
+        <a href="baloto.html">Baloto</a>
+        <a href="miloto.html">MiLoto</a>
+        <a href="chances.html">Chances</a>
+        <a href="probabilidades.html">Probabilidades</a>
+
+    </nav>
+
+    <section class="hero">
+
+        <h1>Probabilidades</h1>
+
+        <p>Descubre las matemáticas detrás del azar.</p>
+
+    </section>
+
+    <main>
+
+        <section class="intro">
+
+            <h2>¿Qué es la probabilidad?</h2>
+
+            <p>
+                La probabilidad mide la posibilidad
+                de que ocurra un evento. Puede
+                expresarse como una fracción,
+                un decimal o un porcentaje.
+            </p>
+
+        </section>
+
+        <h2 class="section-title">
+            Conceptos básicos
+        </h2>
+
+        <section class="cards">
+
+            <article class="card">
+
+                <h3>Evento imposible</h3>
+
+                <p>Probabilidad del 0%.</p>
+
+            </article>
+
+            <article class="card">
+
+                <h3>Evento igualmente probable</h3>
+
+                <p>Probabilidad del 50%.</p>
+
+            </article>
+
+            <article class="card">
+
+                <h3>Evento seguro</h3>
+
+                <p>Probabilidad del 100%.</p>
+
+            </article>
+
+        </section>
+
+        <br>
+
+        <section class="calculator">
+
+            <h2>Calculadora educativa</h2>
+
+            <p>
+                Selecciona un ejemplo para aprender
+                cómo se calcula una probabilidad.
+            </p>
+
+            <label for="ejemplo">
+                Seleccionar ejemplo:
+            </label>
+
+            <select id="ejemplo">
+
+                <option value="1,2">
+                    Obtener cara con una moneda equilibrada
+                </option>
+
+                <option value="1,6">
+                    Obtener un seis con un dado equilibrado
+                </option>
+
+                <option value="3,6">
+                    Obtener un número par con un dado equilibrado
+                </option>
+
+                <option value="4,10">
+                    Sacar una bola azul entre 10 bolas, 4 azules
+                </option>
+
+            </select>
+
+            <button onclick="calcular()">
+                Calcular probabilidad
+            </button>
+
+            <div id="resultado" aria-live="polite">
+                Selecciona un ejemplo
+            </div>
+
+        </section>
+
+        <div class="notice">
+
+            <strong>Recuerda:</strong>
+
+            Una probabilidad matemática no garantiza
+            que un evento ocurra en un intento determinado.
+
+        </div>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © <span id="anio"></span>
+            CHANCE LOCOMBIA 24/7
+        </p>
+
+        <p>Portal informativo y educativo</p>
+
+        <p>Desarrollado en Colombia 🇨🇴</p>
+
+    </footer>
+
+</body>
+
+</html>
